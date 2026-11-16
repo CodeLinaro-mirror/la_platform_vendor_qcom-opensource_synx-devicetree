@@ -11,6 +11,6 @@
 / {
 	model = "Qualcomm Technologies, Inc. coast SoC";
 	compatible = "qcom,coast", "qcom,coastp";
-	qcom,msm-id = <761 0x10000>, <797 0x10000>;
+	qcom,msm-id = <761 0x10000>, <797 0x10000>, <761 0x20000>, <797 0x20000>;
 	qcom,board-id = <0 0>;
 };
